@@ -1,10 +1,7 @@
-## Ocean（Hexo主题中文说明）
-
 Ocean 是基于 Hexo 默认主题 landscape 的功能，设计的一款支持移动设备的主题。 由于我是一枚 Designer 而不是 Coder，所以 Ocean 的代码可能并不完美，希望得到大家的指正！
-<!--more-->
 
 [下载 Ocean](https://github.com/zhwangart/hexo-theme-ocean)
-
+[预览](https://zhwangart.github.io)
 
 ### 感谢
 
@@ -12,7 +9,7 @@ Ocean 是基于 Hexo 默认主题 landscape 的功能，设计的一款支持移
 + MeggeryWang、XantheXuan 提供的英文翻译。
 
 
-![screenshot](https://github.com/zhwangart/hexo-theme-ocean/raw/master/screenshots/hexo-theme-ocean.jpg)
+![Screenshot](https://github.com/zhwangart/hexo-theme-ocean/raw/master/screenshots/hexo-theme-ocean.jpg)
 
 
 ### 安装
@@ -32,8 +29,8 @@ theme: ocean
 ### 更新
 
 ``` bash
-cd themes/ocean
-git pull
+$ cd themes/ocean
+$ git pull
 ```
 
 ### 配置
@@ -53,23 +50,23 @@ rss: /atom.xml
 favicon: /favicon.ico
 brand: /images/shark.svg
 
-# Ocean Video
-# Because I put videos in multiple formats on the same path, I just labeled the path here.
-ocean_video_poster: video poster path      # Optional,Used for display before video loading
-ocean_video_src: video src path      # Video format mp4/ogg/webm
-ocean_video_brand: /images/hexo-inverted.svg      # Optional
+# Ocean 主页视频
+# 鉴于各种浏览器支持的视频格式不同，所以需要多种格式的同名视频，这里离只需要配置好路径即可
+ocean_video_poster: video poster path      # 可选，用于在视频加载之前显示
+ocean_video_src: video src path      # 视频格式 mp4/ogg/webm
+ocean_video_brand: /images/hexo-inverted.svg      # 可选
 
-# Content
-excerpt_link: Read More...
-nav_prev_text: Newer posts
-nav_next_text: Olde posts
-share_text: Share
+# 内容
+excerpt_link: 阅读全文...
+nav_prev_text: 前一篇
+nav_next_text: 后一篇
+share_text: 分享
 
 # fancybox
 fancybox: true
 
 # Local search
-search_text: Search
+search_text: 搜索
 ```
 
 **Ocean** 使用了 [feathericon](https://feathericon.com) 图标库，菜单中的图标定义在“CSS source / css / _partial / navbar.styl”中，可根据需要进行更改或添加。
@@ -77,19 +74,19 @@ search_text: Search
 
 ``` styl
 .nav-item
-  &:nth-child(1)         // home
+  &:nth-child(1)         // 主页
     .nav-item-link
       &::before
         content '\f12f'
-  &:nth-child(2)         // archives
+  &:nth-child(2)         // 归档
     .nav-item-link
       &::before
         content '\f12a'
-  //&:nth-child(3)         // gallery
+  //&:nth-child(3)         // 相册
   //  .nav-item-link
   //    &::before
   //      content '\f1a9'
-  //&:nth-child(4)         // about
+  //&:nth-child(4)         // 关于
   //  .nav-item-link
   //    &::before
   //      content '\f174'
@@ -99,7 +96,7 @@ search_text: Search
 
 需要写在 markdown 的 head 部分
 
-``` md
+``` markdown
 title: Post name
 photos: [
         ["img_url"],
@@ -107,11 +104,19 @@ photos: [
         ] 
 ```
 
+需要**注意**的是，这里说的封面图并不是文章配图，文章配图按照 markdown 的语法写就好了！
+
 ### 相册
 
-需要在 markdown 的 head 部分，这种写法不是很完美，希望能有更好的方法。
+首先需要创建一个 page ，关于页面也一样需要创建。
 
-``` md
+``` bash
+$ hexo new page gallery
+```
+
+然后在编辑 markdown 的时候需要写在 head 部分，这种写法可能不是特别特别的好，希望能有更好的方法。
+
+``` markdown
 title: Gallery
 albums: [
         ["img_url","img_caption"],
