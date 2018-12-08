@@ -1,7 +1,8 @@
-Ocean 是基于 Hexo 默认主题 landscape 的功能，设计的一款支持移动设备的主题。 由于我是一枚 Designer 而不是 Coder，所以 Ocean 的代码可能并不完美，希望得到大家的指正！
+Ocean 是基于 Hexo 默认主题 landscape 的功能，设计的一款支持移动设备的主题，并且集成了 Gitalk 评论功能。 由于我是一枚 Designer 而不是 Coder，所以 Ocean 的代码可能并不完美，希望得到大家的指正！
 
-[下载 Ocean](https://github.com/zhwangart/hexo-theme-ocean)
-[预览](https://zhwangart.github.io)
+如果你喜欢 Ocean 可以 [点这里下载](https://github.com/zhwangart/hexo-theme-ocean)，主题默认使用 Logo 是 Hexo 的 Logo，如果你也喜欢并且想使用我的这个 Shark（小鲨鱼）Logo 的话，那么希望你能给 Ocean 点一个 Star，如果你还把页面底部 theme 的作者改为你自己的名字的话，那么更应该给 Ocean 点一个 Star 了！
+
+[预览 Ocean](https://zhwangart.github.io)
 
 ### 感谢
 
